@@ -1,6 +1,11 @@
 # 👋 Hi, I'm Nitish!  
 ### 🚀 Full Stack Web Developer | CSE Student  
 
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&pause=1000&color=61DAFB&center=true&vCenter=true&width=435&lines=Fullstack+Dev+%7C+React+Enthusiast;YouTuber+@pedrotechnologies;" alt="Typing SVG" />
+</div>
+
+
 Detail-oriented **Computer Science Engineering** student with practical experience in **Full Stack Web Development**, specializing in:  
 - 💻 **MERN Stack** (MongoDB, Express.js, React.js, Node.js)  
 - ⚡ **Next.js**, **TypeScript**, and modern JavaScript (ES6+)  
