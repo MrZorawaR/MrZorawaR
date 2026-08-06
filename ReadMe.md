@@ -1,45 +1,137 @@
-# 👋 Hi, I'm Nitish!  
-<!-- ### 🚀 Full Stack Web Developer | CSE Student   -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=1500&pause=1000&color=61DAFB&center=true&vCenter=true&width=435&lines=Full+Stack+Web+Developer+%7C+CSE+Student;" alt="Typing SVG" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:0B0F19,25:111827,50:00F5FF,75:7C3AED,100:0B0F19&text=Hello,%20I'm%20Nitish&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20Engineer%20•%20Full%20Stack%20•%20AI%20•%20Industrial%20Automation&descAlignY=60"/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=00F5FF&center=true&vCenter=true&width=900&lines=%3E+Booting+NitishOS...;%3E+Software+Engineering+Intern+%40+Samsung+Display;%3E+C%2B%2B+%7C+MFC+%7C+AI+%7C+Full+Stack;%3E+Engineering+Software+That+Matters."/>
+
+<br>
+
+<img src="https://img.shields.io/github/followers/MrZorawaR?style=for-the-badge&color=00F5FF&labelColor=111827"/>
+
+<img src="https://komarev.com/ghpvc/?username=MrZorawaR&label=PROFILE+VIEWS&style=for-the-badge&color=00F5FF"/>
+
+<img src="https://img.shields.io/github/stars/MrZorawaR?style=for-the-badge&color=00F5FF&labelColor=111827"/>
+
+
 </div>
 
-<!-- <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&pause=1000&color=61DAFB&center=true&vCenter=true&width=435&lines=Full+Stack+Web+Developer+%7C+Final+Year+CSE+Student;YouTuber+@pedrotechnologies;" alt="Typing SVG" />
-</div> -->
+---
 
-Detail-oriented **Computer Science Engineering** student with practical experience in **Full Stack Web Development**, specializing in:  
-- 💻 **MERN Stack** (MongoDB, Express.js, React.js, Node.js)  
-- ⚡ **Next.js**, **TypeScript**, and modern JavaScript (ES6+)  
-- 🌐 Developing **responsive, scalable web applications** with a focus on UI design, RESTful API development, backend integration, and performance optimization.  
+# <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="28"/> About Me
 
-### 💡 Experience  
-- 🛠️ **Internships at Naai India, Geeta Technical Hub, and Coding Blocks**  
-- 🔥 Strong foundation in **Data Structures and Algorithms (DSA)**  
-- 🔧 Skilled in **Git/GitHub** and collaborative software development.  
+```cpp
+class Nitish {
 
-### 🌟 Passion  
-Eager to contribute to **high-impact web projects** while continually expanding my expertise in **modern frameworks** and best coding practices.  
+public:
 
+    string role =
+        "Software Development Engineer";
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nitish315) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nitishshyoran420@gmail.com) 
+    string current =
+        "Software Engineering Intern @ Samsung Display";
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=#00C7B7) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-[![GitHub Streak](https://streak-stats.demolab.com?user=MrZorawaR&theme=radical)](https://git.io/streak-stats)
-![](https://github-readme-stats.vercel.app/api?username=MrZorawaR&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=MrZorawaR&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MrZorawaR&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+    vector<string> interests = {
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=MrZorawaR&theme=dark&no-frame=false&no-bg=false&margin-w=4)
+        "C++",
+        "Software Engineering",
+        "Artificial Intelligence",
+        "Industrial Automation",
+        "System Design",
+        "Backend Development"
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=MrZorawaR&limit=5&theme=dark&combine_all_yearly_contributions=true)
+    };
+
+};
+```
+
+I'm a **Computer Science graduate** passionate about building software that solves real-world problems.
+
+Currently, I'm working as a **Software Engineering Intern at Samsung Display**, developing and debugging industrial software using **C++**, **MFC**, and automation concepts while exploring AI-assisted solutions for manufacturing.
+
+Previously, I worked as a **Full Stack Developer**, contributing to the official websites of **Geeta University** and its sister institutes, and building scalable applications using the **MERN Stack**, **Next.js**, and **TypeScript**.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=MrZorawaR&icon=5&color=0)](https://visitcount.itsvg.in)
 
+# ⚡ Currently Engineering
+
+
+| STATUS | DETAILS                                                                  |
+| :----: | ------------------------------------------------------------------------ |
+|   🟢   | Software Engineering Intern @ Samsung Display                            |
+|   🟢   | Developing Industrial Software using C++ & MFC                           |
+|   🟢   | Building AI-Assisted Manufacturing Solutions                             |
+|   🟢   | National-Level Hackathon Winner                                          |
+|   🟢   | Full Stack Developer (MERN • Next.js • TypeScript)                       |
+|   🟢   | Contributed to Official Websites of Geeta University & Sister Institutes |
+
+---
+
+
+# 💀 Tech Arsenal
+
+<div align="center">
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,python,js,ts,html,css&theme=dark"/>
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,recoil,zustand&theme=dark"/>
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,supabase&theme=dark"/>
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma,vercel&theme=dark"/>
+
+</div>
+
+---
+
+# 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=MrZorawaR&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrZorawaR&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+
+<br><br>
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=MrZorawaR&theme=react-dark&hide_border=true&bg_color=0D1117"/>
+
+<br><br>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=MrZorawaR&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+# 🌐 Connect With Me
+
+<div align="center">
+
+<a href="mailto:nitishshyoran420@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-111827?style=for-the-badge&logo=gmail&logoColor=00F5FF"/>
+</a>
+
+<a href="https://linkedin.com/in/nitish315">
+<img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=00F5FF"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ⚡ *"Great software isn't just written. It's engineered."*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:0B0F19,35:00F5FF,70:7C3AED,100:0B0F19"/>
+
+</div>
