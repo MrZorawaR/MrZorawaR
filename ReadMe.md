@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:0B0F19,25:111827,50:00F5FF,75:7C3AED,100:0B0F19&text=Hello,%20I'm%20Nitish&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20Engineer%20•%20Full%20Stack%20•%20AI%20•%20Industrial%20Automation&descAlignY=60"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B0F19,25:111827,50:00F5FF,75:7C3AED,100:0B0F19&text=Hello,%20I'm%20Nitish&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20Engineer%20•%20Full%20Stack%20•%20AI%20•%20Industrial%20Automation&descAlignY=60"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=24&pause=1200&color=00F5FF&center=true&vCenter=true&width=900&lines=%3E+Booting+NitishOS...;%3E+Software+Engineering+Intern+%40+Samsung+Display;%3E+C%2B%2B+%7C+MFC+%7C+AI+%7C+Full+Stack;%3E+Engineering+Software+That+Matters."/>
 
@@ -74,11 +74,11 @@ Previously, I worked as a **Full Stack Developer**, contributing to the official
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,python,js,ts,html,css&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css&theme=dark"/>
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,recoil,zustand&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite,vue&theme=dark"/>
 
 ### Backend
 
@@ -96,9 +96,9 @@ Previously, I worked as a **Full Stack Developer**, contributing to the official
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=MrZorawaR&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrZorawaR&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+<img width="48%" alt="Nitish's Github Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api/?username=MrZorawaR&show_icons=true&include_all_commits=true&count_private=true&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866" height="192px"/>
+<img width="48%" alt="Nitish's Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=MrZorawaR&langs_count=8&layout=compact&theme=react&hide_border=true&bg_color=1F222E&title_color=F85D7F&icon_color=F8D866&hide=Jupyter%20Notebook,Roff" height="192px"/>
+  
 
 <br><br>
 
