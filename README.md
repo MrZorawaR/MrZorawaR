@@ -2,9 +2,9 @@
 
 <img src="assets/nitish-bat-signal.gif" width="100%" alt="Nitish Shyoran — animated Gotham night skyline and bat-signal inspired banner"/>
 
-<a href="https://linkedin.com/in/nitish315"><img src="https://img.shields.io/badge/LinkedIn-090B10?style=for-the-badge&logo=linkedin&logoColor=D6B96C"/></a>
+<a href="https://linkedin.com/in/nitish315"><img src="https://img.shields.io/badge/LinkedIn-090B10?logo=data:image%2Fsvg%2Bxml%3Bbase64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1VjloMy40MTR2MS41NjFoLjA0OWMuNDc2LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNhMi4wNjIgMi4wNjIgMCAxIDEgMC00LjEyNCAyLjA2MiAyLjA2MiAwIDAgMSAwIDQuMTI0ek0zLjU1NSA5aDMuNTY0djExLjQ1MkgzLjU1NXpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMHoiLz48L3N2Zz4=&style=for-the-badge&logoColor=D6B96C"/></a>
 <a href="mailto:work.nitish315@gmail.com"><img src="https://img.shields.io/badge/Email-090B10?style=for-the-badge&logo=gmail&logoColor=D6B96C"/></a>
-<a href="https://github.com/MrZorawaR"><img src="https://img.shields.io/badge/GitHub-090B10?style=for-the-badge&logo=github&logoColor=D6B96C"/></a>
+<a href="https://leetcode.com/u/nitish315/"><img src="https://img.shields.io/badge/Leetcode-090B10?style=for-the-badge&logo=leetcode&logoColor=D6B96C"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=MrZorawaR&style=flat-square&color=5B4A2B&label=VISITORS"/>
 &nbsp;
