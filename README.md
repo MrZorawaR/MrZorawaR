@@ -36,7 +36,9 @@ I like taking complicated problems, understanding what is actually happening, an
 </td>
 <td width="36%" align="center" valign="middle">
 
-<img src="https://cdn.dribbble.com/userupload/21526523/file/original-f6192b5a5a20a7ba5dda445c6542f791.gif" width="100%" alt="Batman animated GIF"/>
+<video width="100%" autoplay loop muted playsinline>
+  <source src="assets/rain.mp4" type="video/mp4">
+</video>
 
 <sub>THE CITY IS QUIET. THE CODE ISN'T.</sub>
 
