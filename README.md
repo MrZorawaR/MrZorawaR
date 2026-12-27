@@ -202,7 +202,7 @@ I'm always experimenting and building. Explore the rest of my public repositorie
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MrZorawaR&bg_color=0D1117&color=C9D1D9&line=D6B96C&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity"/>
+<img width="100%" src="assets/activity.svg"/>
 
 <br/>
 
