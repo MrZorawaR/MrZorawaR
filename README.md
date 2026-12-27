@@ -199,8 +199,9 @@ I'm always experimenting and building. Explore the rest of my public repositorie
 <br/><br/>
 
 <img width="80%" src="https://streak-stats.demolab.com?user=MrZorawaR&hide_border=true&background=0D1117&ring=D6B96C&fire=D6B96C&currStreakLabel=D6B96C&sideLabels=C9D1D9&dates=8293A8&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
-
 <br/><br/>
+
+<p >Activity Graph<p/>
 
 <img width="100%" src="assets/activity.svg"/>
 
