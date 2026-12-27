@@ -18,27 +18,27 @@
 
 <table>
 <tr>
-<td width="62%" valign="middle">
+<td width="64%" valign="middle">
 
-## Hey, I'm Nitish.
+## Hello, I'm Nitish.
 
-**Software Engineer · Full-Stack Developer · AI & Automation**
+I'm a **Software Engineer** who enjoys building useful software — from full-stack applications and backend systems to automation tools and AI-assisted workflows.
 
-I build software that makes complicated things simpler. My work spans full-stack applications, backend development, system-level programming and practical automation.
+I currently work at **Samsung Display**, where my focus is software development, debugging, optimisation and improving engineering workflows.
 
-Currently at **Samsung Display**, I contribute to software development, debugging, optimisation and engineering workflow improvements. Outside work, I'm building products, exploring AI-powered solutions and turning ideas into working applications.
+I like taking complicated problems, understanding what is actually happening, and building a clean solution. Sometimes that means a web application. Sometimes it means digging through a legacy codebase until the bug finally gives up.
 
-<br/>
-
-`BUILD` &nbsp; `SOLVE` &nbsp; `AUTOMATE` &nbsp; `REPEAT`
+- **Focus:** Software Engineering, Full-Stack Development, AI & Automation
+- **Currently:** Senior Engineer at Samsung Display
+- **Education:** B.Tech, Computer Science & Engineering
+- **Based in:** Shamli, Uttar Pradesh, India
 
 </td>
-<td width="38%" valign="middle" align="center">
+<td width="36%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" width="100%" alt="Batman animated rooftop scene"/>
+<img src="https://cdn.dribbble.com/userupload/21526523/file/original-f6192b5a5a20a7ba5dda445c6542f791.gif" width="100%" alt="Batman animated GIF"/>
 
-<sub><b>GOTHAM MODE: ON</b></sub><br/>
-<sub>Currently building something useful.</sub>
+<sub>THE CITY IS QUIET. THE CODE ISN'T.</sub>
 
 </td>
 </tr>
