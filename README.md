@@ -210,16 +210,6 @@ I'm always experimenting and building. Explore the rest of my public repositorie
 
 </div>
 
----
-
-## 🎓 THE FOUNDATION
-
-**B.Tech — Computer Science & Engineering**  
-Geeta University, Panipat · `2022–2026` · **CGPA: 8.0/10**
-
-Data Structures & Algorithms · OOP · DBMS · Operating Systems
-
----
 
 <div align="center">
 
@@ -228,8 +218,5 @@ Data Structures & Algorithms · OOP · DBMS · Operating Systems
 <a href="mailto:work.nitish315@gmail.com"><img src="https://img.shields.io/badge/CONTACT_ME-D6B96C?style=for-the-badge&logo=minutemailer&logoColor=111111"/></a>
 <a href="https://linkedin.com/in/nitish315"><img src="https://img.shields.io/badge/LET'S_CONNECT-171B24?style=for-the-badge&logo=linkedin&logoColor=D6B96C"/></a>
 
-<br/><br/>
-
-<sub>SHAMLI, UTTAR PRADESH, INDIA · SOFTWARE ENGINEER</sub>
 
 </div>
